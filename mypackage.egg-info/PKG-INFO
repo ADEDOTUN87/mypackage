@@ -1,0 +1,15 @@
+Metadata-Version: 2.1
+Name: mypackage
+Version: 0.1
+Summary: EDSA example python package
+Home-page: https://github.com/<ADEDOTUN87>/<MYPACKAGE>
+Author: <AJAYI ADEDOTUN>
+Author-email: <ajayiadedotun4chriest@gmail.com>
+License: MIT
+Requires-Dist: numpy
+
+# mypackage
+this library was created as an example of how to publish our own python package
+
+# How to Install
+...
